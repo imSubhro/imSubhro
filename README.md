@@ -43,23 +43,38 @@ const subhro = {
 # 🚀 Tech Arsenal
 
 ## 🧠 Languages  
-![Languages](https://go-skill-icons.vercel.app/api/icons?i=c,cpp,python,js,php,html,css&perline=12)
+<img src="https://cdn.simpleicons.org/c" width="26" height="26" alt="C" title="C">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/cplusplus" width="26" height="26" alt="C++" title="C++">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/python" width="26" height="26" alt="Python" title="Python">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/javascript" width="26" height="26" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/php" width="26" height="26" alt="PHP" title="PHP">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/html5" width="26" height="26" alt="HTML" title="HTML">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/css" width="26" height="26" alt="CSS" title="CSS">
 
 ## ⚛️ Frameworks / Libraries   
-![Frameworks](https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,redux,tailwind,bootstrap,nodejs,expressjs,flask,fastapi&perline=12)
+<img src="https://cdn.simpleicons.org/react" width="26" height="26" alt="React" title="React">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nextdotjs/_/e6edf3" width="26" height="26" alt="Next.js" title="Next.js">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/redux" width="26" height="26" alt="Redux" title="Redux">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/tailwindcss" width="26" height="26" alt="Tailwind CSS" title="Tailwind CSS">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/bootstrap" width="26" height="26" alt="Bootstrap" title="Bootstrap">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nodedotjs" width="26" height="26" alt="Node.js" title="Node.js">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/express/_/e6edf3" width="26" height="26" alt="Express" title="Express">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/flask" width="26" height="26" alt="Flask" title="Flask">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/fastapi" width="26" height="26" alt="FastAPI" title="FastAPI">
 
 ## 🗄️ Databases & ORMs  
-![Databases](https://go-skill-icons.vercel.app/api/icons?i=mongodb,postgresql,prisma,mysql,sqlite,redis,supabase&perline=12)
+<img src="https://cdn.simpleicons.org/mongodb" width="26" height="26" alt="MongoDB" title="MongoDB">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/postgresql" width="26" height="26" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/prisma/_/e6edf3" width="26" height="26" alt="Prisma" title="Prisma">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/mysql" width="26" height="26" alt="MySQL" title="MySQL">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/sqlite/_/e6edf3" width="26" height="26" alt="SQLite" title="SQLite">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/redis" width="26" height="26" alt="Redis" title="Redis">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/supabase" width="26" height="26" alt="Supabase" title="Supabase">
 
 ## 🤖 AI/ML  
-![AI/ML](https://go-skill-icons.vercel.app/api/icons?i=tensorflow,pytorch,numpy,pandas&perline=12)
+<img src="https://cdn.simpleicons.org/tensorflow" width="26" height="26" alt="TensorFlow" title="TensorFlow">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/pytorch" width="26" height="26" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/numpy/_/e6edf3" width="26" height="26" alt="NumPy" title="NumPy">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/pandas/_/e6edf3" width="26" height="26" alt="Pandas" title="Pandas">
 
 ## ⚙️ DevOps / Cloud 
-![DevOps](https://go-skill-icons.vercel.app/api/icons?i=docker,githubactions,jenkins,kubernetes,helm,argocd,grafana,prometheus,terraform,nginx,cloudflare,linux,bash,aws,vercel,render&perline=12)
+<img src="https://cdn.simpleicons.org/docker" width="26" height="26" alt="Docker" title="Docker">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/githubactions" width="26" height="26" alt="GitHub Actions" title="GitHub Actions">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/jenkins" width="26" height="26" alt="Jenkins" title="Jenkins">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/kubernetes" width="26" height="26" alt="Kubernetes" title="Kubernetes">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/helm/_/e6edf3" width="26" height="26" alt="Helm" title="Helm">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/argo" width="26" height="26" alt="Argo CD" title="Argo CD">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/grafana" width="26" height="26" alt="Grafana" title="Grafana">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/prometheus" width="26" height="26" alt="Prometheus" title="Prometheus">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/terraform" width="26" height="26" alt="Terraform" title="Terraform">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nginx" width="26" height="26" alt="Nginx" title="Nginx">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/cloudflare" width="26" height="26" alt="Cloudflare" title="Cloudflare">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/linux" width="26" height="26" alt="Linux" title="Linux">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/gnubash" width="26" height="26" alt="Bash" title="Bash">&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=aws" width="26" height="26" alt="AWS" title="AWS">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/vercel/_/e6edf3" width="26" height="26" alt="Vercel" title="Vercel">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/render/_/e6edf3" width="26" height="26" alt="Render" title="Render">
 
 ## 🎨 Tools  
-![Design](https://go-skill-icons.vercel.app/api/icons?i=npm,git,wsl,vite,sentry,postman,figma,canva&perline=12)
+<img src="https://cdn.simpleicons.org/npm" width="26" height="26" alt="npm" title="npm">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/git" width="26" height="26" alt="Git" title="Git">&nbsp;&nbsp;<img src="https://img.shields.io/badge/WSL-0078D6?style=flat-square&height=26" alt="WSL" title="WSL">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/vite" width="26" height="26" alt="Vite" title="Vite">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/sentry/_/e6edf3" width="26" height="26" alt="Sentry" title="Sentry">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/postman" width="26" height="26" alt="Postman" title="Postman">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/figma" width="26" height="26" alt="Figma" title="Figma">&nbsp;&nbsp;<img src="https://www.vectorlogo.zone/logos/canva/canva-icon.svg" width="26" height="26" alt="Canva" title="Canva">
 
+---
+
+## 🌐 Open Source Contributions
+
+<sub>Open source work I've done — ranked by stars ⭐ (most stars first)</sub>
+
+| # | Repository | ⭐ | Description |
+|:-:|:--|:-:|:--|
+| 1 | [rdodiya/RestroHub](https://github.com/rdodiya/RestroHub) | ![Stars](https://img.shields.io/github/stars/rdodiya/RestroHub?style=flat-square&color=3B82F6) | Digital menu & restaurant management platform |
+| 2 | [0-Shimanshu/ADIUVARE](https://github.com/0-Shimanshu/ADIUVARE) | ![Stars](https://img.shields.io/github/stars/0-Shimanshu/ADIUVARE?style=flat-square&color=3B82F6) | Smart risk-scoring security layer for Python web apps |
+| 3 | [NileshBagade734-ux/PlaceMentor369](https://github.com/NileshBagade734-ux/PlaceMentor369) | ![Stars](https://img.shields.io/github/stars/NileshBagade734-ux/PlaceMentor369?style=flat-square&color=3B82F6) | Full-stack placement management system with AI assistance |
+| 4 | [chthonn/PiperChat01](https://github.com/chthonn/PiperChat01) | ![Stars](https://img.shields.io/github/stars/chthonn/PiperChat01?style=flat-square&color=3B82F6) | Discord-style real-time chat app with DMs & channels |
+| 5 | [iamkanhaiyakumar/ai-content-generator](https://github.com/iamkanhaiyakumar/ai-content-generator) | ![Stars](https://img.shields.io/github/stars/iamkanhaiyakumar/ai-content-generator?style=flat-square&color=3B82F6) | AI content generation app built with Next.js & TypeScript |
+| 6 | [YASHSHARMAOFFICIALLY/FinanceFlow](https://github.com/YASHSHARMAOFFICIALLY/FinanceFlow) | ![Stars](https://img.shields.io/github/stars/YASHSHARMAOFFICIALLY/FinanceFlow?style=flat-square&color=3B82F6) | Personal finance learning & management platform |
+| 7 | [alokkksharmaa/CodeSync](https://github.com/alokkksharmaa/CodeSync) | ![Stars](https://img.shields.io/github/stars/alokkksharmaa/CodeSync?style=flat-square&color=3B82F6) | Real-time collaborative IDE |
 
 ---
 
@@ -72,7 +87,7 @@ const subhro = {
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=imSubhro&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=3B82F6&line=3B82F6&point=C9D1D9" alt="Contribution Graph"/>
+  <img src="https://ghchart.rshah.org/3b82f6/imSubhro" alt="Contribution Graph"/>
 </div>
 
 ---
