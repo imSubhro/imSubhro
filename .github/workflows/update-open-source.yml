@@ -1,0 +1,111 @@
+name: Update Open Source Section
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Runs daily at midnight UTC
+  workflow_dispatch: # Allows manual trigger
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Fetch and update open source section
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 << 'EOF'
+          import os
+          import re
+          import requests
+
+          TOKEN = os.environ.get("GITHUB_TOKEN", "")
+          HEADERS = {"Authorization": f"Bearer {TOKEN}", "Accept": "application/vnd.github+json"}
+          USERNAME = "imSubhro"
+
+          # Fetch all merged PRs where user is author but not repo owner
+          query = f"is:pr author:{USERNAME} is:merged -user:{USERNAME}"
+          url = "https://api.github.com/search/issues"
+          params = {"q": query, "sort": "updated", "order": "desc", "per_page": 100}
+
+          resp = requests.get(url, headers=HEADERS, params=params)
+          resp.raise_for_status()
+          items = resp.json().get("items", [])
+
+          # Collect unique repos ordered by most recently updated merged PR
+          seen = {}
+          for item in items:
+              repo_url = item.get("repository_url", "")
+              if not repo_url or repo_url in seen:
+                  continue
+              seen[repo_url] = item.get("updated_at", "")
+
+          # Sort repos by their most recent PR update time (descending)
+          sorted_repos = sorted(seen.keys(), key=lambda r: seen[r], reverse=True)
+
+          # Fetch star counts for the top 3 repos
+          entries = []
+          for repo_url in sorted_repos[:3]:
+              r = requests.get(repo_url, headers=HEADERS)
+              if r.status_code != 200:
+                  continue
+              data = r.json()
+              full_name = data.get("full_name", "")
+              stars = data.get("stargazers_count", 0)
+
+              # Format star count (e.g. 29100 → 29.1k)
+              if stars >= 1000:
+                  star_str = f"{stars/1000:.1f}k".rstrip("0").rstrip(".")
+                  if star_str.endswith("k"):
+                      pass  # keep as-is
+              else:
+                  star_str = str(stars)
+
+              pr_link = f"https://github.com/{full_name}/pulls?q=is%3Apr+author%3A{USERNAME}"
+              entries.append(f"[{full_name}]({pr_link}) ★ {star_str}")
+
+          all_prs_link = f"https://github.com/search?q=is%3Apr+author%3A{USERNAME}+is%3Amerged+-user%3A{USERNAME}&type=pullrequests"
+          entries.append(f"[all PRs →]({all_prs_link})")
+
+          new_line = "Merged into " + " · ".join(entries)
+          new_block = f"<!-- OPEN_SOURCE_START -->\n{new_line}\n<!-- OPEN_SOURCE_END -->"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          updated = re.sub(
+              r"<!-- OPEN_SOURCE_START -->.*?<!-- OPEN_SOURCE_END -->",
+              new_block,
+              content,
+              flags=re.DOTALL,
+          )
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+
+          print("Open source section updated.")
+          print(new_line)
+          EOF
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git diff --quiet README.md || (
+            git add README.md &&
+            git commit -m "chore: update open source section" &&
+            git push
+          )

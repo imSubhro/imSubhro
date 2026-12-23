@@ -57,7 +57,9 @@ TOOLS
 
 ### Open source
 
-Merged into [rdodiya/RestroHub](https://github.com/rdodiya/RestroHub/pulls?q=is%3Apr+author%3AimSubhro) · [0-Shimanshu/ADIUVARE](https://github.com/0-Shimanshu/ADIUVARE/pulls?q=is%3Apr+author%3AimSubhro) · [chthonn/PiperChat01](https://github.com/chthonn/PiperChat01/pulls?q=is%3Apr+author%3AimSubhro) · [all PRs →](https://github.com/search?q=is%3Apr+author%3AimSubhro+is%3Amerged+-user%3AimSubhro&type=pullrequests)
+<!-- OPEN_SOURCE_START -->
+Merged into [rdodiya/RestroHub](https://github.com/rdodiya/RestroHub/pulls?q=is%3Apr+author%3AimSubhro) ★ 36 · [0-Shimanshu/ADIUVARE](https://github.com/0-Shimanshu/ADIUVARE/pulls?q=is%3Apr+author%3AimSubhro) ★ 27 · [chthonn/PiperChat01](https://github.com/chthonn/PiperChat01/pulls?q=is%3Apr+author%3AimSubhro) ★ 24 · [all PRs →](https://github.com/search?q=is%3Apr+author%3AimSubhro+is%3Amerged+-user%3AimSubhro&type=pullrequests)
+<!-- OPEN_SOURCE_END -->
 
 ---
 
@@ -66,7 +68,7 @@ Merged into [rdodiya/RestroHub](https://github.com/rdodiya/RestroHub/pulls?q=is%
 [![Profile views](https://komarev.com/ghpvc/?username=imSubhro&style=flat-square&color=3b82f6&label=profile+views)](https://github.com/imSubhro) [![GitHub stars](https://img.shields.io/github/stars/imSubhro?style=flat-square&color=3b82f6&label=stars)](https://github.com/imSubhro)
 
 <details>
-<summary>👀 contribution snake</summary>
+<summary>👀 </summary>
 <br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imSubhro/imSubhro/output/github-snake-dark.svg">
