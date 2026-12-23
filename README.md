@@ -4,15 +4,16 @@
   <img src="assets/banner-dark.svg" alt="Subhro Mohanta. Building full-stack products and exploring the world of AI/ML.">
 </picture>
 
-### Hi there [<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="28" height="28" alt="👋">], I'm Subhro!
+### Hi there <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="28" height="28" alt="👋">, I'm Subhro!
 
 I build full-stack web apps and AI-powered products, and I still get excited every time something I made works in production. Always learning, always shipping. If you want to build something together, say hi!
-
----
-
-| | | |
-|:--|:--|:--|
-| <img src="https://cdn.simpleicons.org/react" width="16" height="16"> **Full-stack Development** | <img src="https://cdn.simpleicons.org/tensorflow" width="16" height="16"> **AI/ML** | <img src="https://cdn.simpleicons.org/vercel/_/e6edf3" width="16" height="16"> **Cloud & DevOps** |
+<table>
+  <tr>
+    <td align="center" width="200"><img src="https://cdn.simpleicons.org/nextdotjs/_/e6edf3" width="28" height="28" alt="Next.js" title="Next.js"><br><b>Full-stack Development</b></td>
+    <td align="center" width="200"><img src="https://cdn.simpleicons.org/langchain" width="28" height="28" alt="LangChain" title="LangChain"><br><b>AI/ML</b></td>
+    <td align="center" width="200"><img src="https://cdn.simpleicons.org/vercel/_/e6edf3" width="28" height="28" alt="Vercel" title="Vercel"><br><b>Cloud & DevOps</b></td>
+  </tr>
+</table>
 
 - 💡 Currently building **scalable MERN stack applications**
 - 🚀 Shipping **AI-powered products**
