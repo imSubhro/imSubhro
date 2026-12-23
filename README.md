@@ -40,11 +40,24 @@ TOOLS
 
 ### GitHub stats
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=imSubhro&show_icons=true&count_private=true&custom_title=git+log+--stat&hide_border=true&bg_color=00000000&title_color=3b82f6&icon_color=3b82f6&ring_color=3b82f6&text_color=8b949e&disable_animations=true)](https://github.com/imSubhro)&nbsp;&nbsp;[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=imSubhro&layout=compact&langs_count=6&card_width=467&custom_title=ls+~/languages&hide_border=true&bg_color=00000000&title_color=3b82f6&text_color=8b949e&disable_animations=true)](https://github.com/imSubhro)
+<table>
+<tr>
+<td>
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=imSubhro&show_icons=true&count_private=true&custom_title=git+log+--stat&hide_border=true&bg_color=00000000&title_color=3b82f6&icon_color=3b82f6&ring_color=3b82f6&text_color=8b949e&disable_animations=true)](https://github.com/imSubhro)
+
+</td>
+<td>
+
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=imSubhro&layout=compact&langs_count=6&card_width=467&custom_title=ls+~/languages&hide_border=true&bg_color=00000000&title_color=3b82f6&text_color=8b949e&disable_animations=true)](https://github.com/imSubhro)
+
+</td>
+</tr>
+</table>
 
 ### Open source
 
-Merged into [rdodiya/RestroHub](https://github.com/rdodiya/RestroHub/pulls?q=is%3Apr+author%3AimSubhro) · [0-Shimanshu/ADIUVARE](https://github.com/0-Shimanshu/ADIUVARE/pulls?q=is%3Apr+author%3AimSubhro) · [chthonn/PiperChat01](https://github.com/chthonn/PiperChat01/pulls?q=is%3Apr+author%3AimSubhro) · [iamkanhaiyakumar/ai-content-generator](https://github.com/iamkanhaiyakumar/ai-content-generator/pulls?q=is%3Apr+author%3AimSubhro) · [YASHSHARMAOFFICIALLY/FinanceFlow](https://github.com/YASHSHARMAOFFICIALLY/FinanceFlow/pulls?q=is%3Apr+author%3AimSubhro) · [alokkksharmaa/CodeSync](https://github.com/alokkksharmaa/CodeSync/pulls?q=is%3Apr+author%3AimSubhro) · [all PRs →](https://github.com/search?q=is%3Apr+author%3AimSubhro+is%3Amerged+-user%3AimSubhro&type=pullrequests)
+Merged into [rdodiya/RestroHub](https://github.com/rdodiya/RestroHub/pulls?q=is%3Apr+author%3AimSubhro) · [0-Shimanshu/ADIUVARE](https://github.com/0-Shimanshu/ADIUVARE/pulls?q=is%3Apr+author%3AimSubhro) · [chthonn/PiperChat01](https://github.com/chthonn/PiperChat01/pulls?q=is%3Apr+author%3AimSubhro) · [all PRs →](https://github.com/search?q=is%3Apr+author%3AimSubhro+is%3Amerged+-user%3AimSubhro&type=pullrequests)
 
 ---
 
@@ -52,9 +65,12 @@ Merged into [rdodiya/RestroHub](https://github.com/rdodiya/RestroHub/pulls?q=is%
 
 [![Profile views](https://komarev.com/ghpvc/?username=imSubhro&style=flat-square&color=3b82f6&label=profile+views)](https://github.com/imSubhro) [![GitHub stars](https://img.shields.io/github/stars/imSubhro?style=flat-square&color=3b82f6&label=stars)](https://github.com/imSubhro)
 
-👀  
+<details>
+<summary>👀 contribution snake</summary>
+<br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imSubhro/imSubhro/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/imSubhro/imSubhro/output/github-snake.svg">
   <img alt="A blue snake eating my contribution graph" src="https://raw.githubusercontent.com/imSubhro/imSubhro/output/github-snake.svg">
 </picture>
+</details>
