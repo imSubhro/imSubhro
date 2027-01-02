@@ -59,7 +59,7 @@ TOOLS
 ### Open source
 
 <!-- OPEN_SOURCE_START -->
-Merged into [chthonn/PiperChat01](https://github.com/chthonn/PiperChat01/pulls?q=is%3Apr+author%3AimSubhro) ★ 24 · [NileshBagade734-ux/PlaceMentor369](https://github.com/NileshBagade734-ux/PlaceMentor369/pulls?q=is%3Apr+author%3AimSubhro) ★ 25 · [alokkksharmaa/CodeSync](https://github.com/alokkksharmaa/CodeSync/pulls?q=is%3Apr+author%3AimSubhro) ★ 6 · [all PRs →](https://github.com/search?q=is%3Apr+author%3AimSubhro+is%3Amerged+-user%3AimSubhro&type=pullrequests)
+Merged into [chthonn/PiperChat01](https://github.com/chthonn/PiperChat01/pulls?q=is%3Apr+author%3AimSubhro) ★ 24 · [NileshBagade734-ux/PlaceMentor369](https://github.com/NileshBagade734-ux/PlaceMentor369/pulls?q=is%3Apr+author%3AimSubhro) ★ 24 · [alokkksharmaa/CodeSync](https://github.com/alokkksharmaa/CodeSync/pulls?q=is%3Apr+author%3AimSubhro) ★ 6 · [all PRs →](https://github.com/search?q=is%3Apr+author%3AimSubhro+is%3Amerged+-user%3AimSubhro&type=pullrequests)
 <!-- OPEN_SOURCE_END -->
 
 ---
